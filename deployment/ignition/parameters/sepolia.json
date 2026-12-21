@@ -1,5 +1,12 @@
 {
   "OrbitalForge42Module": {
     "initialOwner": "0xE4ddd5E954EF6a4d292663f0F9Df33650d481220"
+  },
+  "OrbitalForge42MultisigModule": {
+    "signers": [
+      "0x2CFA172d4EccA8097F4039D8D8add7CBf573a3e5",
+      "0x7af06926DD5824607e5aAEB6E9d563C9D7547879",
+      "0x1ffa15cBdE740f046D52BCC46d3a56091E678181"
+    ]
   }
 }
